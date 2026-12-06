@@ -1,0 +1,27 @@
+[project]
+name = "counselbot"
+version = "0.1.0"
+description = "CounselBot: Veridian Legal Hub RAG assistant with hybrid search, cross-encoder reranking, ethical walls, and SQL RAG."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "docling>=2.156.0",
+    "fastapi>=0.165.2",
+    "fastembed>=0.9.1",
+    "groq>=1.7.0",
+    "pydantic>=2.7.0",
+    "pydantic-settings>=2.3.0",
+    "pyjwt>=2.15.1",
+    "python-dotenv>=1.0.1",
+    "qdrant-client>=1.20.0",
+    "uvicorn>=0.55.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["backend"]
+testpaths = ["backend/tests"]
+addopts = "-v"

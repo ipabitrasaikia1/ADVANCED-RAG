@@ -1,0 +1,1 @@
+"""CounselBot backend application package."""
